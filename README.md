@@ -1,17 +1,17 @@
 # Logistics for consideration 
 
-## 12-18 months before
-
 Biometrics conference typically attracts 80-120 attendees with two parallel sessions. 
 The venue should have one room that caters up to 150-200 attendees and another room that fits up to 60-80 attendees.
 The venue should also have a room for poster space, have Wi-Fi access and be accessible.
 
 Usually the day before the conference is the pre-conference workshops. Aim to have at least three workshops, with at least one that is likely to generate a moderate surplus.
 
+## 12-18 months before
+
 - [ ] Confirm dates, making sure that they don't coincide with other major statistical conferences and the teaching period
 - [ ] Search for and book the venue
 - [ ] Assign leads for the scientific program, website, finance, venue and communications. Give each task an owner and deadline.
-- [ ] Set a budget, registration fees and break-even attendance. Include invited speaker costs, catering, AV, venue, name tags, conference bags, conference booklets, poster boards, and buses for conference dinner (if applicable).
+- [ ] Set a budget, registration fees and break-even attendance. Include invited speaker costs, catering, AV, venue, name tags, conference bags, conference booklets, poster boards, and buses for the conference dinner (if applicable).
 - [ ] Seek sponsorship and/or leverage grants to offset invited speaker costs.
 - [ ] Invite keynote speakers and workshop presenters. 
 - [ ] Set up the conference website.
@@ -35,6 +35,10 @@ Usually the day before the conference is the pre-conference workshops. Aim to ha
 - [ ] Send attendees a practical email with arrival instructions, registration hours, the program and an on-site contact.
 - [ ] Arrange a photographer for the conference.
 
+## Student prizes
+
+- Make sure that the student presenters are not scheduled on Friday.
+- Organise judges for student presentations and posters
 
 ## During and after
 
