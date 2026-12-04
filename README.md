@@ -15,6 +15,7 @@ Note: * attendance number does depend on location (e.g. less for NZ and WA) and 
 ## Scientific and Program Committee
 
 The Chair of SPC should be jointly selected by the Chair of LOC and the President. The Chair should ensure that the committee is representative of the community (broadly: agriculture, ecology & environment, medical & health, methods & general application) and ensure gender diversity. 
+Similarly, the Chair should ensure that there is diversity (gender & area) in the invited speakers. The Chair should also make sure that invited speakers are not drawn from recent [invited speakers](https://github.com/IBS-AR/conference-organisation/blob/main/Invited%20Speakers.md). 
 
 ## Student prizes
 
@@ -30,10 +31,11 @@ The registration should minimally seek the following information:
 - Full name
 - Affiliation
 - Email
+- Registration type -- single day, full conference, student full conference, retiree full conference
 - Agreement to have photos taken and released
+- Agreement to the conference code of conduct
 - Willingness to be Chair of the session during the conference
 - Whether they will be attending the conference dinner (noting that the dinner is included in the full registration cost)
-- Registration type -- single day, full conference, student full conference, retiree full conference
 
 Fees:
 
@@ -47,9 +49,15 @@ The abstract submission form should minimally seek the following information:
 - Affiliation
 - Email
 - Coauthors
+- _Talk_ title (note: emphasis on talk since two people entered Mr./Dr. as their response!)
 - Abstract
 - Short Biography (Optional)
 - Agreement on whether the poster or presentation can be shared publicly (or ask respondents to write DONOTUPLOAD in the filename at upload time)
+
+## Code of conduct 
+
+- Ensure that the code of conduct is on the website
+- Name the conference allies for reporting any issues
 
 ## Pre-conference workshops
 
