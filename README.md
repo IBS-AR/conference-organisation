@@ -1,5 +1,19 @@
 # Logistics for consideration 
 
+## Conference format
+
+The conference generally follows the format below:
+
+- Monday: pre-conference workshops
+- Monday evening: welcome reception
+- Tuesday: full day of scientific talks
+- Tuesday afternoon/evening: poster session
+- Wednesday morning: Half a day of scientific talks
+- Wednesday afternoon: social events 
+- Thursday: full day of scientific talks
+- Thursday evening: conference dinner
+- Friday morning: Half a day of scientific talks
+
 ## Venue
 
 The conference typically attracts 80–120* attendees and runs up to two parallel sessions. The venue should provide:
@@ -11,6 +25,18 @@ The conference typically attracts 80–120* attendees and runs up to two paralle
 - Step-free access from the venue entrance to all conference rooms and presentation areas, as well as accessible toilets.
 
 Note: * attendance number does depend on location (e.g. less for NZ and WA) and other factors (clashing with other conferences), so adjust accordingly.
+
+## Catering
+
+Food is important! Don't make it sandwiches every day. 
+
+Make sure there is coffee, tea and water. 
+
+Make Wed and Fri lunches packed or easy to take-away.
+
+## Name tags 
+
+- Ensure that the name is printed on both sides of the name tag
 
 ## Scientific and Program Committee
 
@@ -32,6 +58,7 @@ The registration should minimally seek the following information:
 - Affiliation
 - Email
 - Registration type -- single day, full conference, student full conference, retiree full conference
+- Dietary requirements
 - Agreement to have photos taken and released
 - Agreement to the conference code of conduct
 - Willingness to be Chair of the session during the conference
@@ -40,6 +67,10 @@ The registration should minimally seek the following information:
 Fees:
 
 In general, the registration fee should aim for break-even or a moderate surplus for 80-100 attendees. Student fees have traditionally been 50% of the full fees, but it can be higher if it doesn't cover all the cost of an individual. Consider also adding long-term member Retirees as another category, giving a reduced registration cost to them. 
+
+Workshop registration:
+
+Make this a separate registration so that it is easier for non-conference attendees to register.
 
 ## Abstract submission 
 
